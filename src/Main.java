@@ -1,22 +1,20 @@
 void main() {
-//    Prime Number
-    int number = 12;
-    boolean isPrimeNumber = isPrime(number);
-    System.out.println(isPrimeNumber);
+//    Check an Armstrong number
+//    153 is an Armstrong number
+
+    Scanner sc = new Scanner(System.in);
+    int num = sc.nextInt();
+    boolean isArmStrong = isArmstrong(num);
+    System.out.println(isArmStrong);
 }
 
-static boolean isPrime(int number) {
-    if (number <= 1) {
-        return false;
+static boolean isArmstrong(int num) {
+    int original = num;
+    int sum = 0;
+    while(num > 0) {
+        int rem = num % 10;
+        num = num / 10;
+        sum = sum + rem * rem * rem;
     }
-    int start = 2;
-    while (start * start <= number) {
-        if (number % start ==0 ){
-            return false;
-        }
-        start++;
-    }
-
-    return start * start > number;
+    return sum == original;
 }
-
