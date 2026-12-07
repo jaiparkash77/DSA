@@ -1,11 +1,10 @@
 void main() {
-//    Check an Armstrong number
-//    153 is an Armstrong number
-
-    Scanner sc = new Scanner(System.in);
-    int num = sc.nextInt();
-    boolean isArmStrong = isArmstrong(num);
-    System.out.println(isArmStrong);
+//  Print all 3-digit Armstrong numbers
+    for (int i = 100; i<1000; i++) {
+        if (isArmstrong(i)) {
+            System.out.println(i);
+        }
+    }
 }
 
 static boolean isArmstrong(int num) {
