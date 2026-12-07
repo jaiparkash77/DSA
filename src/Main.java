@@ -1,6 +1,6 @@
 void main() {
 //    Prime Number
-    int number = 37;
+    int number = 12;
     boolean isPrimeNumber = isPrime(number);
     System.out.println(isPrimeNumber);
 }
@@ -17,6 +17,6 @@ static boolean isPrime(int number) {
         start++;
     }
 
-    return true;
+    return start * start > number;
 }
 
