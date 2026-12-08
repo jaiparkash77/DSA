@@ -1,21 +1,19 @@
 void main() {
-    //A primitive is basically something you can not break further
+//  Print all 3-digit Armstrong numbers
+    for (int i = 100; i<1000; i++) {
+        if (isArmstrong(i)) {
+            System.out.println(i);
+        }
+    }
+}
 
-//    int rollNumber = 10; // Integer
-//    char ch = 't'; // Character
-//    float marks = 86.2f;
-//    double largeDecimalNumber = 4598497.2654;
-//    long longInteger = 546687687645L;
-//    boolean check = true;
-
-    Scanner input = new Scanner(System.in);
-    // int rollNumber = input.nextInt();
-    // float marks = input.nextFloat();
-    String name = input.nextLine();
-
-    // System.out.println(rollNumber);
-    // System.out.println(marks);
-    System.out.println(name);
-    
-    input.close();
+static boolean isArmstrong(int num) {
+    int original = num;
+    int sum = 0;
+    while(num > 0) {
+        int rem = num % 10;
+        num = num / 10;
+        sum = sum + rem * rem * rem;
+    }
+    return sum == original;
 }
